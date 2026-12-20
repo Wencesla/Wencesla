@@ -1,4 +1,4 @@
-# Hi, I'm Wencesla 👋
+# Hi, I'm Wencesla
 
 I am interested in web application security, Linux, and building practical lab environments for learning and testing vulnerabilities.
 
