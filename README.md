@@ -1,8 +1,4 @@
-Here's a README template for your GitHub profile based on the information you provided:
 
-### GitHub Profile README Template
-
-```markdown
 # Hi there, I'm Wencesla 👋
 
 ## 👀 About Me
@@ -30,12 +26,3 @@ Feel free to connect with me on GitHub to discuss Linux, shell scripting, virtua
 
 ⭐️ **If you find my repositories useful, please consider starring them!**
 
-```
-
-### Instructions
-
-1. **Copy and paste** the template into a `README.md` file in your GitHub profile repository (usually named `.github` or simply the root of your user account).
-2. **Personalize** it further by adding links to any social media profiles, blogs, or other platforms.
-3. **Expand on any sections** as you grow your skill set or start new projects.
-
-This README will give your GitHub visitors a good overview of your interests, current learning paths, and skills. Let me know if you'd like to adjust or add anything!
