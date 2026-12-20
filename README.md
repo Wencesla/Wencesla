@@ -1,28 +1,25 @@
+# Hi, I'm Wencesla 👋
 
-# Hi there, I'm Wencesla 👋
+I am interested in web application security, Linux, and building practical lab environments for learning and testing vulnerabilities.
 
-## 👀 About Me
-I am passionate about **Linux**, **Bash**, and **Shell Scripting**, with a growing interest in **Cybersecurity**. My journey in tech revolves around mastering these areas to build efficient systems, automate tasks, and enhance security practices.
+## Featured Project
 
-## 🌱 Currently Learning
-I'm currently diving into **Virtualization** technologies, particularly **KVM (Kernel-based Virtual Machine)** and **QEMU (Quick Emulator)**. I am exploring how these tools can be leveraged to create virtualized environments, enhance system security, and optimize performance for various workloads.
+### [Damn Vulnerable RESTaurant API Game](https://github.com/Wencesla/Damn-Vulnerable-RESTaurant-API-Game)
 
-## 💻 Skills and Technologies
-- **Linux Administration**: Managing and configuring Linux systems for optimal performance.
-- **Bash and Shell Scripting**: Writing scripts to automate tasks, manage files, and streamline system operations.
-- **Cybersecurity Fundamentals**: Learning to secure systems, network protocols, and defend against common threats.
-- **Virtualization**: Working with KVM and QEMU to create and manage virtual environments.
+My clone of the Damn Vulnerable RESTaurant API Game: an intentionally vulnerable FastAPI application used to practice identifying, exploiting, and fixing API security issues in a controlled local environment.
 
-## 🚀 Projects and Repositories
-Stay tuned for my upcoming repositories where I'll share projects and scripts related to:
-- **Linux automation** using Bash and Shell scripting.
-- **Virtualization setups** with KVM and QEMU.
-- **Cybersecurity scripts** for securing Linux environments.
+- Python and FastAPI
+- PostgreSQL
+- Docker and Docker Compose
+- REST API security
+- Linux shell scripts
+- Safe local setup for security labs
 
-## 📫 How to Reach Me
-Feel free to connect with me on GitHub to discuss Linux, shell scripting, virtualization, or any exciting tech projects you have in mind!
+> Run intentionally vulnerable applications only in isolated environments.
 
----
+## Focus
 
-⭐️ **If you find my repositories useful, please consider starring them!**
-
+- API security and OWASP Top 10 risks
+- Vulnerability analysis and remediation
+- Security automation with SAST, DAST, and IaC tooling
+- Reproducible, containerized development environments
